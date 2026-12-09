@@ -16,13 +16,14 @@ a{color:#2C6A50}
 </head>
 <body><main>
 <h1>Privacy policy</h1>
-<p class="d">Amburr · Last updated 7 December 2026</p>
+<p class="d">Amburr · Last updated 9 December 2026</p>
 
 <p>Amburr is a personal bookkeeping app. It was built so your money records stay with you. This policy explains, in plain words, what the app does with your information.</p>
 
 <h2>The short version</h2>
 <ul>
-<li>Your entries are saved <b>only on your phone</b>. We don't have servers that store them.</li>
+<li>Your personal book is saved <b>only on your phone</b>.</li>
+<li>If you choose to use a <b>shared book</b>, its entries are encrypted on your phone before they sync. The sync service stores only scrambled data, and we can't read it.</li>
 <li>No account or sign-up is needed.</li>
 <li>No ads, no tracking, no analytics, and no selling of data.</li>
 <li>The app never connects to your bank and never asks for a bank login.</li>
@@ -30,6 +31,17 @@ a{color:#2C6A50}
 
 <h2>What the app stores, and where</h2>
 <p>Everything you enter (amounts, categories, notes, bills, budgets, savings goals and settings) is stored in the app's private storage on your device. We, the developers, cannot see it. If you uninstall the app or clear its data, it is deleted from your phone.</p>
+
+<h2>Shared books (optional)</h2>
+<p>A shared book lets you and people you invite, such as your partner, log entries together. It's off unless you create or join one. When you use one:</p>
+<ul>
+<li><b>What is synced:</b> the shared book's entries and its shared settings (categories, budgets, bills, recurring transactions, savings goals and currency). Your personal book, theme, app lock and other phone-only settings are never synced.</li>
+<li><b>Encryption:</b> everything is encrypted on your phone (AES-256-GCM) before it leaves. The key is only inside the invite code or QR code, which you share yourself. Neither we nor the sync service can read your entries.</li>
+<li><b>Sync service:</b> encrypted data is stored with Google Firebase (Cloud Firestore, in the United States), a service of Google LLC. Google handles it under its own terms and privacy policy.</li>
+<li><b>Anonymous ID:</b> to sync, Firebase gives your phone a random anonymous ID. It isn't linked to your name, email or phone number. We use it only so the service knows which phones belong to which shared book.</li>
+<li><b>Names you enter:</b> the name you type when joining is stored inside the encrypted data, so other members can see who logged an entry.</li>
+<li><b>Leaving and deleting:</b> leaving a shared book stops syncing and removes it from your phone. When everyone has left, the encrypted data can no longer be opened by anyone. To ask us to delete a shared book's encrypted data from the sync service, email us at the address below.</li>
+</ul>
 
 <h2>Backups and exports</h2>
 <p>You can save a backup or export your entries (for example as a CSV file or image). These files are created only when you ask, and are saved to your phone or sent through an app you choose (such as email or a messaging app). Once shared, they are handled by that app or service under its own privacy policy.</p>
@@ -49,7 +61,7 @@ a{color:#2C6A50}
 <p>Amburr is meant for adults managing their own money. It is not directed at children under 13, and it does not knowingly collect information from anyone.</p>
 
 <h2>Changes to this policy</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date. If the app ever starts storing data outside your phone (for example, an optional cloud sync), we will update this policy and ask for your permission in the app first.</p>
+<p>If this policy changes, the new version will be posted on this page with a new date. If the app starts storing any other data outside your phone, we will update this policy and ask for your permission in the app first.</p>
 
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:get.amburr@gmail.com">get.amburr@gmail.com</a></p>
